@@ -21,4 +21,4 @@ Mechanical Engineering → AI → Deep Reinforcement Learning
 
 ---
 
-Learn. Build. Explore.
+**Learn. Build. Explore.**
