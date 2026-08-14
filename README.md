@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sepehr
 
-<!--
-**ItsSepehrYousefi/ItsSepehrYousefi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering student exploring programming, AI, and Deep Reinforcement Learning.
 
-Here are some ideas to get you started:
+## Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Mathematics
+- Programming fundamentals
+- Machine Learning
+
+## Building
+
+- Programming projects
+- Engineering projects
+- AI experiments
+
+## Long-Term Direction
+
+Mechanical Engineering → AI → Deep Reinforcement Learning
+
+---
+
+Learn. Build. Explore.
